@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+        <title>Rock Paper Scissors</title> <!--text at the top tab of browser-->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!--wrapper (container for all of the text)-->
+        <div class="wrapper">
+            <h1>Rock Paper Scissors</h1>
+
+            <h3>Choose!</h3>
+
+            <!--choices div for selection choices-->
+            <div id="choices">
+                <!--upon clicking the button, call the function game and pass it players choice-->
+                <button onclick="Game('Rock')">🗿</button> <!--rock is moai emoji-->
+                <button onclick="Game('Paper')">📜</button>
+                <button onclick="Game('Scissors')">✂️</button>
+            </div>
+
+            <div id="player-choice">PLAYER: </div>
+            <div id="computer-choice">COMPUTER: </div>
+            <div id="resultDisplay">RESULT</div>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
